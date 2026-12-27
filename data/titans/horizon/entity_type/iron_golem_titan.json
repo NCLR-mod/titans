@@ -1,0 +1,17 @@
+{
+  "template": "minecraft:iron_golem",
+  "attributes": {
+    "minecraft:max_health": 1024.0,
+    "minecraft:follow_range": 512.0,
+    "minecraft:step_height": 3.0,
+    "minecraft:armor": 24.0,
+    "minecraft:knockback_resistance": 1.0,
+    "minecraft:attack_damage": 28000.0
+  },
+  "width": 4.9,
+  "height": 9.45,
+  "eye_height": 8.032,
+  "model": "titans:iron_golem_titan#main",
+  "texture": "titans:entity/iron_golem_titan",
+  "fire_immune": true
+}

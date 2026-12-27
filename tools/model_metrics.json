@@ -1,0 +1,262 @@
+{
+  "zombie_titan": {
+    "tex": "textures/entity/titans/zombie_titan/zombie_titan.png",
+    "tex_size": [
+      256,
+      256
+    ],
+    "layer_uv": [
+      64,
+      64
+    ],
+    "scale": 16.0,
+    "parts": 0,
+    "boxes": 1,
+    "bbox_px": [
+      -8.0,
+      8.0,
+      -10.0,
+      24.0,
+      -10.0,
+      4.0
+    ],
+    "visual_blocks_wh": [
+      16.0,
+      34.0
+    ]
+  },
+  "skeleton_titan": {
+    "tex": "textures/entity/titans/skeleton_titan/skeleton_titan.png",
+    "tex_size": [
+      256,
+      256
+    ],
+    "layer_uv": [
+      64,
+      64
+    ],
+    "scale": 16.0,
+    "parts": 0,
+    "boxes": 1,
+    "bbox_px": [
+      -6.48,
+      6.48,
+      -8.0,
+      24.04,
+      -4.0,
+      4.0
+    ],
+    "visual_blocks_wh": [
+      12.96,
+      32.04
+    ]
+  },
+  "creeper_titan": {
+    "tex": "textures/entity/titans/creeper_titan/creeper_titan.png",
+    "tex_size": [
+      1024,
+      1024
+    ],
+    "layer_uv": [
+      64,
+      64
+    ],
+    "scale": 16.0,
+    "parts": 0,
+    "boxes": 1,
+    "bbox_px": [
+      -5.66,
+      5.66,
+      -2.0,
+      24.43,
+      -10.14,
+      4.0
+    ],
+    "visual_blocks_wh": [
+      14.14,
+      26.43
+    ]
+  },
+  "spider_titan": {
+    "tex": "textures/entity/titans/spider_titan/spider_titan.png",
+    "tex_size": [
+      256,
+      256
+    ],
+    "layer_uv": [
+      64,
+      64
+    ],
+    "scale": 16.0,
+    "parts": 0,
+    "boxes": 1,
+    "bbox_px": [
+      -5.0,
+      5.0,
+      11.0,
+      23.66,
+      -16.34,
+      15.0
+    ],
+    "visual_blocks_wh": [
+      31.34,
+      12.66
+    ]
+  },
+  "iron_golem_titan": {
+    "tex": "textures/entity/titans/golem_titans/iron_golem_titan.png",
+    "tex_size": [
+      512,
+      256
+    ],
+    "layer_uv": [
+      128,
+      64
+    ],
+    "scale": 24.0,
+    "parts": 0,
+    "boxes": 1,
+    "bbox_px": [
+      -13.0,
+      13.0,
+      -18.5,
+      24.0,
+      -8.5,
+      5.5
+    ],
+    "visual_blocks_wh": [
+      39.0,
+      63.75
+    ]
+  },
+  "blaze_titan": {
+    "tex": "textures/entity/titans/blaze_titan/blaze_titan.png",
+    "tex_size": [
+      256,
+      128
+    ],
+    "layer_uv": [
+      64,
+      32
+    ],
+    "scale": 17.0,
+    "parts": 0,
+    "boxes": 1,
+    "bbox_px": [
+      -11.0,
+      11.0,
+      -4.0,
+      8.0,
+      -11.13,
+      11.13
+    ],
+    "visual_blocks_wh": [
+      23.66,
+      12.75
+    ]
+  },
+  "ghast_titan": {
+    "tex": "textures/entity/titans/ghast_titan/ghast_titan.png",
+    "tex_size": [
+      2048,
+      1024
+    ],
+    "layer_uv": [
+      64,
+      32
+    ],
+    "scale": 100.0,
+    "parts": 0,
+    "boxes": 1,
+    "bbox_px": [
+      -8.0,
+      8.0,
+      8.0,
+      37.0,
+      -8.0,
+      8.0
+    ],
+    "visual_blocks_wh": [
+      100.0,
+      181.25
+    ]
+  },
+  "wither_skeleton_titan": {
+    "tex": "textures/entity/titans/skeleton_titan/wither_skeleton_titan/wither_skeleton_titan.png",
+    "tex_size": [
+      256,
+      256
+    ],
+    "layer_uv": [
+      64,
+      64
+    ],
+    "scale": 28.0,
+    "parts": 0,
+    "boxes": 1,
+    "bbox_px": [
+      -6.48,
+      6.48,
+      -8.0,
+      24.04,
+      -4.0,
+      4.0
+    ],
+    "visual_blocks_wh": [
+      22.68,
+      56.07
+    ]
+  },
+  "ender_colossus": {
+    "tex": "textures/entity/titans/ender_colossus/ender_colossus.png",
+    "tex_size": [
+      1024,
+      1024
+    ],
+    "layer_uv": [
+      64,
+      64
+    ],
+    "scale": 24.0,
+    "parts": 0,
+    "boxes": 1,
+    "bbox_px": [
+      -8.0,
+      8.0,
+      -26.0,
+      23.97,
+      -4.0,
+      4.0
+    ],
+    "visual_blocks_wh": [
+      24.0,
+      74.96
+    ]
+  },
+  "witherzilla": {
+    "tex": "textures/entity/titans/god_titans/witherzilla.png",
+    "tex_size": [
+      1024,
+      1024
+    ],
+    "layer_uv": [
+      64,
+      64
+    ],
+    "scale": 512.0,
+    "parts": 0,
+    "boxes": 1,
+    "bbox_px": [
+      -12.0,
+      12.0,
+      -3.0,
+      23.9,
+      -4.0,
+      4.0
+    ],
+    "visual_blocks_wh": [
+      768.0,
+      860.8
+    ]
+  }
+}

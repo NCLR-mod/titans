@@ -1,0 +1,17 @@
+{
+  "template": "minecraft:wither_skeleton",
+  "attributes": {
+    "minecraft:max_health": 900.0,
+    "minecraft:follow_range": 512.0,
+    "minecraft:step_height": 3.0,
+    "minecraft:armor": 24.0,
+    "minecraft:knockback_resistance": 1.0,
+    "minecraft:attack_damage": 7850.0
+  },
+  "width": 2.8,
+  "height": 9.6,
+  "eye_height": 8.16,
+  "model": "titans:wither_skeleton_titan#main",
+  "texture": "titans:entity/wither_skeleton_titan",
+  "fire_immune": true
+}

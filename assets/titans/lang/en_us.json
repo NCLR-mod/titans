@@ -1,0 +1,22 @@
+{
+  "entity.titans.zombie_titan": "Zombie Titan",
+  "item.titans.zombie_titan_spawn_egg": "Zombie Titan Spawn Egg",
+  "entity.titans.skeleton_titan": "Skeleton Titan",
+  "item.titans.skeleton_titan_spawn_egg": "Skeleton Titan Spawn Egg",
+  "entity.titans.creeper_titan": "Creeper Titan",
+  "item.titans.creeper_titan_spawn_egg": "Creeper Titan Spawn Egg",
+  "entity.titans.spider_titan": "Spider Titan",
+  "item.titans.spider_titan_spawn_egg": "Spider Titan Spawn Egg",
+  "entity.titans.iron_golem_titan": "Iron Golem Titan",
+  "item.titans.iron_golem_titan_spawn_egg": "Iron Golem Titan Spawn Egg",
+  "entity.titans.blaze_titan": "Blaze Titan",
+  "item.titans.blaze_titan_spawn_egg": "Blaze Titan Spawn Egg",
+  "entity.titans.ghast_titan": "Ghast Titan",
+  "item.titans.ghast_titan_spawn_egg": "Ghast Titan Spawn Egg",
+  "entity.titans.wither_skeleton_titan": "Wither Skeleton Titan",
+  "item.titans.wither_skeleton_titan_spawn_egg": "Wither Skeleton Titan Spawn Egg",
+  "entity.titans.ender_colossus": "Ender Colossus",
+  "item.titans.ender_colossus_spawn_egg": "Ender Colossus Spawn Egg",
+  "entity.titans.witherzilla": "Witherzilla",
+  "item.titans.witherzilla_spawn_egg": "Witherzilla Spawn Egg"
+}

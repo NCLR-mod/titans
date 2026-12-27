@@ -1,0 +1,17 @@
+{
+  "template": "minecraft:wither",
+  "attributes": {
+    "minecraft:max_health": 1024.0,
+    "minecraft:follow_range": 512.0,
+    "minecraft:step_height": 3.0,
+    "minecraft:armor": 100.0,
+    "minecraft:knockback_resistance": 0.3,
+    "minecraft:attack_damage": 10.0
+  },
+  "width": 3.6,
+  "height": 14.0,
+  "eye_height": 11.9,
+  "model": "titans:witherzilla#main",
+  "texture": "titans:entity/witherzilla",
+  "fire_immune": true
+}

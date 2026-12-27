@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "titans:item/ender_colossus_spawn_egg"
+  }
+}

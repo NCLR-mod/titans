@@ -1,0 +1,22 @@
+{
+  "entity.titans.zombie_titan": "僵尸泰坦",
+  "item.titans.zombie_titan_spawn_egg": "僵尸泰坦刷怪蛋",
+  "entity.titans.skeleton_titan": "骷髅泰坦",
+  "item.titans.skeleton_titan_spawn_egg": "骷髅泰坦刷怪蛋",
+  "entity.titans.creeper_titan": "苦力怕泰坦",
+  "item.titans.creeper_titan_spawn_egg": "苦力怕泰坦刷怪蛋",
+  "entity.titans.spider_titan": "蜘蛛泰坦",
+  "item.titans.spider_titan_spawn_egg": "蜘蛛泰坦刷怪蛋",
+  "entity.titans.iron_golem_titan": "铁傀儡泰坦",
+  "item.titans.iron_golem_titan_spawn_egg": "铁傀儡泰坦刷怪蛋",
+  "entity.titans.blaze_titan": "烈焰人泰坦",
+  "item.titans.blaze_titan_spawn_egg": "烈焰人泰坦刷怪蛋",
+  "entity.titans.ghast_titan": "恶魂泰坦",
+  "item.titans.ghast_titan_spawn_egg": "恶魂泰坦刷怪蛋",
+  "entity.titans.wither_skeleton_titan": "凋灵骷髅泰坦",
+  "item.titans.wither_skeleton_titan_spawn_egg": "凋灵骷髅泰坦刷怪蛋",
+  "entity.titans.ender_colossus": "末影巨像",
+  "item.titans.ender_colossus_spawn_egg": "末影巨像刷怪蛋",
+  "entity.titans.witherzilla": "凋灵斯拉",
+  "item.titans.witherzilla_spawn_egg": "凋灵斯拉刷怪蛋"
+}

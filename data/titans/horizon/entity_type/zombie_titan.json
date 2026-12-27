@@ -1,0 +1,17 @@
+{
+  "template": "minecraft:zombie",
+  "attributes": {
+    "minecraft:max_health": 900.0,
+    "minecraft:follow_range": 512.0,
+    "minecraft:step_height": 3.0,
+    "minecraft:armor": 24.0,
+    "minecraft:knockback_resistance": 1.0,
+    "minecraft:attack_damage": 915.0
+  },
+  "width": 2.4,
+  "height": 7.8,
+  "eye_height": 6.63,
+  "model": "titans:zombie_titan#main",
+  "texture": "titans:entity/zombie_titan",
+  "fire_immune": true
+}

@@ -1,0 +1,17 @@
+{
+  "template": "minecraft:spider",
+  "attributes": {
+    "minecraft:max_health": 900.0,
+    "minecraft:follow_range": 512.0,
+    "minecraft:step_height": 3.0,
+    "minecraft:armor": 20.0,
+    "minecraft:knockback_resistance": 1.0,
+    "minecraft:attack_damage": 750.0
+  },
+  "width": 4.9,
+  "height": 3.15,
+  "eye_height": 2.677,
+  "model": "titans:spider_titan#main",
+  "texture": "titans:entity/spider_titan",
+  "fire_immune": true
+}

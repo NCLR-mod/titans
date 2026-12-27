@@ -1,0 +1,17 @@
+{
+  "template": "minecraft:enderman",
+  "attributes": {
+    "minecraft:max_health": 1024.0,
+    "minecraft:follow_range": 512.0,
+    "minecraft:step_height": 3.0,
+    "minecraft:armor": 40.0,
+    "minecraft:knockback_resistance": 1.0,
+    "minecraft:attack_damage": 6750.0
+  },
+  "width": 2.7,
+  "height": 13.05,
+  "eye_height": 11.093,
+  "model": "titans:ender_colossus#main",
+  "texture": "titans:entity/ender_colossus",
+  "fire_immune": true
+}

@@ -1,0 +1,17 @@
+{
+  "template": "minecraft:creeper",
+  "attributes": {
+    "minecraft:max_health": 900.0,
+    "minecraft:follow_range": 512.0,
+    "minecraft:step_height": 3.0,
+    "minecraft:armor": 24.0,
+    "minecraft:knockback_resistance": 1.0,
+    "minecraft:attack_damage": 975.0
+  },
+  "width": 2.4,
+  "height": 6.8,
+  "eye_height": 5.78,
+  "model": "titans:creeper_titan#main",
+  "texture": "titans:entity/creeper_titan",
+  "fire_immune": true
+}

@@ -1,0 +1,17 @@
+{
+  "template": "minecraft:blaze",
+  "attributes": {
+    "minecraft:max_health": 900.0,
+    "minecraft:follow_range": 512.0,
+    "minecraft:step_height": 3.0,
+    "minecraft:armor": 40.0,
+    "minecraft:knockback_resistance": 1.0,
+    "minecraft:attack_damage": 915.0
+  },
+  "width": 2.4,
+  "height": 7.2,
+  "eye_height": 6.12,
+  "model": "titans:blaze_titan#main",
+  "texture": "titans:entity/blaze_titan",
+  "fire_immune": true
+}

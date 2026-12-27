@@ -1,0 +1,9 @@
+id = "titans"
+name = "泰坦生存 (The Titans)"
+version = "0.1.0"
+description = "泰坦生存本体模组 0.1.0：新增 10 个高版本泰坦实体与对应刷怪蛋（僵尸/骷髅/苦力怕/蜘蛛/铁傀儡/烈焰人/恶魂/凋灵骷髅/末影巨像/凋灵斯拉），使用原版生物 AI、原版模型放大与高额基础属性，作为后续泰坦技能、装备、矿石与自然生成的基线版本。"
+authors = ["ranrui151"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 64

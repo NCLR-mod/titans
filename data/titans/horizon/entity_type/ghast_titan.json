@@ -1,0 +1,16 @@
+{
+  "template": "minecraft:ghast",
+  "attributes": {
+    "minecraft:max_health": 900.0,
+    "minecraft:follow_range": 512.0,
+    "minecraft:step_height": 3.0,
+    "minecraft:armor": 40.0,
+    "minecraft:knockback_resistance": 1.0
+  },
+  "width": 12.0,
+  "height": 12.0,
+  "eye_height": 10.2,
+  "model": "titans:ghast_titan#main",
+  "texture": "titans:entity/ghast_titan",
+  "fire_immune": true
+}

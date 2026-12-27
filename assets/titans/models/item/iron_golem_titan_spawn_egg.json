@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "titans:item/iron_golem_titan_spawn_egg"
+  }
+}
